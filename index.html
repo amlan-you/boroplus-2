@@ -239,7 +239,6 @@ body.landscape #rotate{display:grid}
       <div class="end-txt"><h1>One Cream,<br><span>Many Benefits.</span></h1></div>
     </div>
     <div class="endctas fix">
-      <button class="btn ghost" id="cta-know">Know More</button>
       <button class="btn" id="cta-buy">Buy Now</button>
     </div>
   </section>
@@ -264,7 +263,6 @@ const A = {
   },
   video : ''
 };
-const KNOW_URL = '#';
 const BUY_URL  = '#';
 
 const CFG = {
@@ -747,7 +745,6 @@ $('#btn-play').addEventListener('click', () => { ac(); enterGame(); });
 $('#btn-start').addEventListener('click', () => { ac(); startCountdown(); });
 $('#s-score').addEventListener('click', goEnd);
 const cta = url => e => { e.preventDefault(); if (url && url !== '#') window.open(url, '_blank', 'noopener,noreferrer'); };
-$('#cta-know').addEventListener('click', cta(KNOW_URL));
 $('#cta-buy').addEventListener('click', cta(BUY_URL));
 
 sizeStage();
